@@ -11,9 +11,9 @@ GitHub Traffic Analytics Dashboard
 This dashboard automatically aggregates and displays GitHub traffic statistics (views and clones) for repositories managed by ynoda714.
 
 ### Tracked Repositories
+- [EasyMolKit-matlab](https://github.com/ynoda714/EasyMolKit-matlab) — Reproductions of published chemoinformatics papers using RDKit
 - [AnyNMR-matlab](https://github.com/ynoda714/AnyNMR-matlab) — Read and process Bruker / Varian / JEOL NMR raw data
 - [AnyResearch-matlab](https://github.com/ynoda714/AnyResearch-matlab) — Research trend analysis and literature collection with OpenAlex and arXiv
-- [EasyMolKit-matlab](https://github.com/ynoda714/EasyMolKit-matlab) — Reproductions of published chemoinformatics papers using RDKit
 - [ElabftwKit-matlab](https://github.com/ynoda714/ElabftwKit-matlab) — Turn instrument output files into structured eLabFTW records (unofficial)
 
 ### Update Frequency

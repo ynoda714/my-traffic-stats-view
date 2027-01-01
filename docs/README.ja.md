@@ -9,9 +9,9 @@ GitHub トラフィック分析ダッシュボード
 このダッシュボードは、ynoda714 が管理する GitHub リポジトリのトラフィック統計（ビュー数、クローン数）を毎日自動集計して表示します。
 
 ### 表示対象リポジトリ
+- [EasyMolKit-matlab](https://github.com/ynoda714/EasyMolKit-matlab) — RDKit を使ったケモインフォマティクス公開論文の再現
 - [AnyNMR-matlab](https://github.com/ynoda714/AnyNMR-matlab) — Bruker / Varian / JEOL の NMR 生データの読み込みと解析
 - [AnyResearch-matlab](https://github.com/ynoda714/AnyResearch-matlab) — OpenAlex と arXiv を使った研究動向分析と文献収集
-- [EasyMolKit-matlab](https://github.com/ynoda714/EasyMolKit-matlab) — RDKit を使ったケモインフォマティクス公開論文の再現
 - [ElabftwKit-matlab](https://github.com/ynoda714/ElabftwKit-matlab) — 装置の出力ファイルを eLabFTW の構造化レコードに変換（非公式）
 
 ### 更新頻度
