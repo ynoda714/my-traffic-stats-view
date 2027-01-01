@@ -9,9 +9,10 @@ GitHub トラフィック分析ダッシュボード
 このダッシュボードは、ynoda714 が管理する GitHub リポジトリのトラフィック統計（ビュー数、クローン数）を毎日自動集計して表示します。
 
 ### 表示対象リポジトリ
-- [AnyNMR-matlab](https://github.com/ynoda714/AnyNMR-matlab)
-- [AnyResearch-matlab](https://github.com/ynoda714/AnyResearch-matlab)
-- [EasyMolKit-matlab](https://github.com/ynoda714/EasyMolKit-matlab)
+- [AnyNMR-matlab](https://github.com/ynoda714/AnyNMR-matlab) — Bruker / Varian / JEOL の NMR 生データの読み込みと解析
+- [AnyResearch-matlab](https://github.com/ynoda714/AnyResearch-matlab) — OpenAlex と arXiv を使った研究動向分析と文献収集
+- [EasyMolKit-matlab](https://github.com/ynoda714/EasyMolKit-matlab) — RDKit を使ったケモインフォマティクス公開論文の再現
+- [ElabftwKit-matlab](https://github.com/ynoda714/ElabftwKit-matlab) — 装置の出力ファイルを eLabFTW の構造化レコードに変換（非公式）
 
 ### 更新頻度
 毎日 00:30 JST（UTC 15:30）に自動更新
@@ -22,14 +23,14 @@ GitHub トラフィック分析ダッシュボード
 
 ダッシュボードには以下の情報が表示されます：
 
-1. **サマリーテーブル（Cumulative Totals）**
-   - 各リポジトリの累計ビュー数とクローン数
+1. **サマリーと累積クローン数**
+   - 全体の合計値と、リリース時期を重ねた累積推移
 
-2. **時系列グラフ（Views / Clones — All Repositories）**
-   - 全リポジトリ統合の日別トラフィック推移
+2. **リポジトリ別の集計と月別クローン数**
+   - 各リポジトリの合計、最新リリース、月ごとの推移
 
-3. **リポジトリ別詳細グラフ（Per Repository）**
-   - 各リポジトリの個別トラフィック詳細
+3. **日別トラフィック（折りたたみ）**
+   - ビュー数とクローン数の日別推移
 
 ### 🔧 技術情報
 
